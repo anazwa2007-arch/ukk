@@ -1,66 +1,63 @@
-<footer class="footer set-bg" data-setbg="{{ asset('assets/img/footer-bg.jpg') }}">
+<footer class="footer">
     <div class="container">
-        <div class="row justify-content-start">
-            <div class="col-lg-4 col-md-6 col-sm-6">
-                <div class="footer__about text-start">
-                    <div class="footer__logo">
-                        <a href="/"><img src="{{ asset('assets/img/logobakery1.png') }}" width="120px"
-                                height="72px"alt=""></a>
-                    </div>
-                    <p>Make Cake and Pastry with love!</p>
-                </div>
-            </div>
-            <div class="col-lg-4 col-md-6 col-sm-6">
+        <div class="row justify-content-center">
+            <!-- Tentang Kami Section -->
+            <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
                 <div class="footer__widget">
-                    <h6>KONTAK SAYA</h6>
-                    <ul>
-                        <li><i class="fa fa-whatsapp fa-2x" style="margin-right:1rem" aria-hidden="true"></i>
-                            (+62) 821-4355-4927</li>
-                        <li><i class="fa fa-envelope-o fa-2x" style="margin-right:1rem" aria-hidden="true"></i>amandavania@gmail.com</li>
-
-                    </ul>
-                </div>
-            </div>
-            <div class="col-lg-4 col-md-6 col-sm-6">
-                <div class="footer__widget">
-                    <h6>JAM KERJA</h6>
-                    <ul>
-                        <li>Senin - Jumat: 08:00 – 20.00</li>
-                        <li>Sabtu - Minggu: 09:00 – 15.00</li>
-                    </ul>
+                    <h6 class="footer__title">TENTANG KAMI</h6>
+                    <p class="footer__description">
+                        Kami menyediakan berbagai koleksi tas berkualitas tinggi untuk memenuhi kebutuhan gaya hidup Anda. 
+                        Dari tas sekolah, laptop, outdoor, hingga casual - semua tersedia di sini.
+                    </p>
                 </div>
             </div>
 
-            {{-- <div class="col-lg-4 col-md-6 col-sm-6">
-                <div class="footer__newslatter">
-                    <h6>Subscribe</h6>
-                    <p>Get latest updates and offers.</p>
-                    <form action="#">
-                        <input type="text" placeholder="Email">
-                        <button type="submit"><i class="fa fa-send-o"></i></button>
-                    </form>
+            <!-- Kontak Section -->
+            <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
+                <div class="footer__widget">
+                    <h6 class="footer__title">HUBUNGI KAMI</h6>
+                    <ul class="footer__contact">
+                        <li>
+                            <i class="fa fa-phone" aria-hidden="true"></i>
+                            <span>(+62) 857-9172-8684</span>
+                        </li>
+                        <li>
+                            <i class="fa fa-envelope" aria-hidden="true"></i>
+                            <span>anazwa2007@gmail.com</span>
+                        </li>
+                        <li>
+                            <i class="fa fa-map-marker" aria-hidden="true"></i>
+                            <span>Indonesia</span>
+                        </li>
+                    </ul>
                 </div>
-            </div> --}}
-        </div>
-    </div>
-    {{-- <div class="copyright">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-7">
-                    <p class="copyright__text text-white"><!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
-                      Copyright &copy;<script>document.write(new Date().getFullYear());</script> All rights reserved
-                  </p>
-              </div>
-              <div class="col-lg-5">
-                <div class="copyright__widget">
-                    <ul>
-                        <li><a href="#">Privacy Policy</a></li>
-                        <li><a href="#">Terms & Conditions</a></li>
-                        <li><a href="#">Site Map</a></li>
+            </div>
+
+            <!-- Jam Kerja Section -->
+            <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
+                <div class="footer__widget">
+                    <h6 class="footer__title">JAM OPERASIONAL</h6>
+                    <ul class="footer__hours">
+                        <li>
+                            <span class="day">Senin - Jumat</span>
+                            <span class="time">08:00 - 20:00</span>
+                        </li>
+                        <li>
+                            <span class="day">Sabtu - Minggu</span>
+                            <span class="time">09:00 - 15:00</span>
+                        </li>
                     </ul>
                 </div>
             </div>
         </div>
+
+        <!-- Copyright Section -->
+        <div class="row">
+            <div class="col-12">
+                <div class="footer__copyright">
+                    <p>&copy; <script>document.write(new Date().getFullYear());</script> Toko Tas. All Rights Reserved.</p>
+                </div>
+            </div>
+        </div>
     </div>
-</div> --}}
 </footer>

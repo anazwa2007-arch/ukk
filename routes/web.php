@@ -5,7 +5,8 @@ use App\Http\Controllers\CheckoutController;
 use App\Http\Controllers\DaftarAlamatController;
 use App\Http\Controllers\DashboardUserController;
 use App\Http\Controllers\DataKategoriController;
-use App\Http\Controllers\DataKueController;
+use App\Http\Controllers\DataTasController;
+use App\Http\Controllers\ForgotPasswordController;
 use App\Http\Controllers\KeranjangController;
 use App\Http\Controllers\LoginController;
 use App\Http\Controllers\OngkirController;
@@ -60,7 +61,7 @@ Route::get('/', function () {
         $komentarUser = null;
     }
     return view('landingpage.welcome', [
-        'kues' => $bestProduks,
+        'tas' => $bestProduks,
         'kategoris' => $kategoris,
         'komentars' => $komentars,
         'komentarUser' => $komentarUser,
@@ -70,7 +71,8 @@ Route::get('/', function () {
 
 
 Route::get('/about', function () {
-    return view('landingpage.about');
+    $setting = Setting::first();
+    return view('landingpage.about', ['setting' => $setting]);
 });
 
 Route::get('/shop', [DashboardUserController::class, 'shop']);
@@ -97,6 +99,12 @@ Route::get('/login', [LoginController::class, 'index'])->name('login')->middlewa
 Route::post('/login', [LoginController::class, 'login']);
 Route::post('/logout', [LoginController::class, 'logout']);
 
+// Forgot Password Routes
+Route::get('/forgot-password', [ForgotPasswordController::class, 'showLinkRequestForm'])->name('password.request');
+Route::post('/forgot-password', [ForgotPasswordController::class, 'sendResetLinkEmail'])->name('password.email');
+Route::get('/reset-password/{token}', [ForgotPasswordController::class, 'showResetForm'])->name('password.reset');
+Route::post('/reset-password', [ForgotPasswordController::class, 'reset'])->name('password.update');
+
 Route::get('/register', [RegisterController::class, 'index'])->middleware('guest');
 Route::post('/register', [RegisterController::class, 'register']);
 
@@ -104,7 +112,7 @@ Route::group(['prefix' => 'adminpage', 'Middleware' => ['login', 'level:admin']]
     Route::get('/', [LoginController::class, 'index']);
 });
 
-Route::resource('/data-kue', DataKueController::class)->middleware('admin');
+Route::resource('/data-tas', DataTasController::class)->middleware('admin');
 Route::get('/data-kategori/list/{kategori:id}', [DataKategoriController::class, 'list']);
 Route::resource('/data-kategori', DataKategoriController::class)->middleware('admin');
 

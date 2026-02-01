@@ -19,12 +19,13 @@
                     <div class="row">
                         <div class="col-md-4 border-right">
                             <div class="d-flex flex-column align-items-center text-center p-3 py-5">
-                                @if (auth()->user()->foto == null)
-                                    <img class="rounded-circle mt-5" style="aspect-ratio: 1/1" width="150px"
-                                        src="https://st3.depositphotos.com/15648834/17930/v/600/depositphotos_179308454-stock-illustration-unknown-person-silhouette-glasses-profile.jpg">
+                                @if (auth()->user()->foto)
+                                    <img class="rounded-circle mt-5" style="aspect-ratio: 1/1; object-fit: cover;" width="150px" height="150px"
+                                        src="{{ asset('storage/' . auth()->user()->foto) }}"
+                                        onerror="this.onerror=null; this.src='https://st3.depositphotos.com/15648834/17930/v/600/depositphotos_179308454-stock-illustration-unknown-person-silhouette-glasses-profile.jpg';">
                                 @else
-                                    <img class="rounded-circle mt-5" style="aspect-ratio: 1/1" width="150px"
-                                        src="{{ asset('storage/' . auth()->user()->foto) }}">
+                                    <img class="rounded-circle mt-5" style="aspect-ratio: 1/1; object-fit: cover;" width="150px" height="150px"
+                                        src="https://st3.depositphotos.com/15648834/17930/v/600/depositphotos_179308454-stock-illustration-unknown-person-silhouette-glasses-profile.jpg">
                                 @endif
 
                                 <div class="input-group mt-3">

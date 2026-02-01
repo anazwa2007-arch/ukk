@@ -31,7 +31,25 @@ class ProfileController extends Controller
         if (!isset($validatedData['foto'])) {
             $validatedData['foto'] = auth()->user()->foto;
         } else {
-            $validatedData['foto'] = $request->foto->store('fotoProfil', 'public');
+            // Simpan ke storage/app/public/fotoProfil
+            $pathStorage = $request->foto->store('fotoProfil', 'public');
+            
+            // Copy juga ke public/storage/fotoProfil untuk akses langsung
+            $fileName = basename($pathStorage);
+            $publicPath = public_path('storage/fotoProfil');
+            
+            // Buat folder jika belum ada
+            if (!file_exists($publicPath)) {
+                mkdir($publicPath, 0755, true);
+            }
+            
+            // Copy file
+            copy(
+                storage_path('app/public/' . $pathStorage),
+                $publicPath . '/' . $fileName
+            );
+            
+            $validatedData['foto'] = $pathStorage;
         }
         // return 'tes';
 

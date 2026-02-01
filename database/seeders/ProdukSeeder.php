@@ -16,22 +16,13 @@ class ProdukSeeder extends Seeder
     public function run()
     {
         Produk::create([
-            'nama' => 'Bento Cake',
-            'kategori_id' => 3,
-            'deskripsi' => 'Amanda Kiyowoooooo',
+            'nama' => 'Tas Ransel wd 1000',
+            'kategori_id' => 1,
+            'deskripsi' => 'Memiliki bahan tahan air',
             'harga' => 50000,
             'stock' => 14,
             'berat' => 200,
             'foto' => 'fotoKue/5k7NtGgAD2s3GusCJ0hKObewAGHQq7Lij4xDhrJu.jpg'
-        ]);
-        Produk::create([
-            'nama' => 'Croisant',
-            'kategori_id' => 5,
-            'deskripsi' => 'Amanda Lucuuuu Bocillll',
-            'harga' => 15000,
-            'stock' => 17,
-            'berat' => 100,
-            'foto' => 'fotoKue/jsTr11VHzqQaf5vwvzYJp7TBwPeCcI9OHJCMe86i.jpg'
         ]);
     }
 }

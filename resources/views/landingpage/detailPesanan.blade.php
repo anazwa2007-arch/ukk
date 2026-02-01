@@ -368,7 +368,7 @@
                                                                             </fieldset>
                                                                             <div class="ms-3">
                                                                                 <button class="btn btn-sm"
-                                                                                    style="border: 2px solid #dda5a5; color: #dda5a5"
+                                                                                    style="border: 2px solid #000; color: #000"
                                                                                     type="submit">Simpan</button>
                                                                             </div>
                                                                         </div>

@@ -121,7 +121,7 @@
                                         <span
                                             class="myratings">{{ $ratingUser !== null ? $ratingUser->rating : '0' }}</span>
 
-                                        <h4 class="mt-1 text-dark">Nilai Kue</h4>
+                                        <h4 class="mt-1 text-dark">Nilai Produk</h4>
                                         <input type="hidden" name="produk_id" value="{{ $produk->id }}">
 
 

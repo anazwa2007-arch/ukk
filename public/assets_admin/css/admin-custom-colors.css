@@ -1,0 +1,284 @@
+/* Admin Panel Custom Colors - Matching Landing Page Theme */
+
+/* Primary Color - Purple-Blue (Matching Landing Page) */
+:root {
+    --primary-color: #667eea;
+    --primary-hover: #764ba2;
+    --primary-light: #8b5cf6;
+    --primary-dark: #5568d3;
+}
+
+/* Secondary Color - Pink (Matching Landing Page) */
+:root {
+    --secondary-color: #f5576c;
+    --secondary-hover: #f093fb;
+    --secondary-light: #ff7eb3;
+    --secondary-dark: #d63384;
+}
+
+/* Sidebar Background - Gradient (Matching Login Page) */
+.sidebar {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+}
+
+/* Sidebar Links - Dark Text for Contrast */
+.sidebar .nav-link {
+    color: #1a1a1a !important;
+}
+
+.sidebar .nav-link:hover,
+.sidebar .nav-link.active {
+    background-color: rgba(255, 255, 255, 0.3) !important;
+    color: #000000 !important;
+}
+
+/* Sidebar Icons - Dark for Contrast */
+.sidebar .nav-link i {
+    color: #1a1a1a !important;
+}
+
+/* Sidebar Headings - Dark for Contrast */
+.sidebar .nav-heading {
+    color: #2d2d2d !important;
+    font-weight: 600 !important;
+}
+
+/* Sidebar Collapsed Menu Items - Dark for Contrast */
+.sidebar .nav-content a {
+    color: #1a1a1a !important;
+}
+
+.sidebar .nav-content a:hover {
+    color: #000000 !important;
+    background-color: rgba(255, 255, 255, 0.25) !important;
+}
+
+/* Sidebar Logo/Brand - Dark for Contrast */
+.sidebar .sidebar-brand {
+    color: #000000 !important;
+}
+
+/* Sidebar Text - Dark for Contrast */
+.sidebar span {
+    color: #1a1a1a !important;
+}
+
+/* Header Background */
+.header {
+    background-color: #ffffff !important;
+}
+
+/* Primary Buttons */
+.btn-primary {
+    background-color: var(--primary-color) !important;
+    border-color: var(--primary-color) !important;
+}
+
+.btn-primary:hover {
+    background-color: var(--primary-hover) !important;
+    border-color: var(--primary-hover) !important;
+}
+
+/* Card Headers */
+.card-header {
+    background-color: #f8fafc !important;
+    border-bottom: 1px solid #e2e8f0 !important;
+}
+
+.card-header h6 {
+    color: var(--primary-color) !important;
+}
+
+/* Table Headers */
+.table thead th {
+    background-color: var(--primary-color) !important;
+    color: #ffffff !important;
+}
+
+/* Form Focus States */
+.form-control:focus {
+    border-color: var(--primary-color) !important;
+    box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25) !important;
+}
+
+/* Badge Colors */
+.badge-primary {
+    background-color: var(--primary-color) !important;
+}
+
+.badge-secondary {
+    background-color: var(--secondary-color) !important;
+}
+
+/* Success Color - Matching Login Page */
+.badge-success {
+    background-color: #28C76F !important;
+}
+
+/* Warning Color - Matching Login Page */
+.badge-warning {
+    background-color: #f59e0b !important;
+}
+
+/* Danger Color - Matching Login Page */
+.badge-danger {
+    background-color: #f5576c !important;
+}
+
+/* Links */
+a {
+    color: var(--primary-color) !important;
+}
+
+a:hover {
+    color: var(--primary-hover) !important;
+}
+
+/* Pagination */
+.page-link {
+    color: var(--primary-color) !important;
+}
+
+.page-link:hover {
+    background-color: var(--primary-color) !important;
+    border-color: var(--primary-color) !important;
+    color: #ffffff !important;
+}
+
+/* Active States */
+.nav-tabs .nav-link.active {
+    background-color: var(--primary-color) !important;
+    color: #ffffff !important;
+    border-color: var(--primary-color) !important;
+}
+
+/* Progress Bars */
+.progress-bar {
+    background-color: var(--primary-color) !important;
+}
+
+/* Dropdown Items */
+.dropdown-item:hover {
+    background-color: var(--primary-color) !important;
+    color: #ffffff !important;
+}
+
+/* Custom Scrollbar */
+.sidebar::-webkit-scrollbar {
+    width: 8px;
+}
+
+.sidebar::-webkit-scrollbar-track {
+    background: #1e293b;
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+    background: #475569;
+    border-radius: 4px;
+}
+
+.sidebar::-webkit-scrollbar-thumb:hover {
+    background: #64748b;
+}
+
+/* Text Colors */
+.text-primary {
+    color: var(--primary-color) !important;
+}
+
+.text-secondary {
+    color: var(--secondary-color) !important;
+}
+
+/* Background Colors */
+.bg-primary {
+    background-color: var(--primary-color) !important;
+}
+
+.bg-secondary {
+    background-color: var(--secondary-color) !important;
+}
+
+/* Border Colors */
+.border-primary {
+    border-color: var(--primary-color) !important;
+}
+
+.border-secondary {
+    border-color: var(--secondary-color) !important;
+}
+
+/* Footer - Matching Login Page Gradient */
+.footer {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+    color: #ffffff !important;
+    position: relative !important;
+    bottom: 0 !important;
+    width: 100% !important;
+    margin-top: auto !important;
+}
+
+/* Ensure body and main content take full height */
+body {
+    min-height: 100vh !important;
+    display: flex !important;
+    flex-direction: column !important;
+}
+
+#main {
+    flex: 1 !important;
+    display: flex !important;
+    flex-direction: column !important;
+}
+
+/* Card Hover Effects */
+.card:hover {
+    box-shadow: 0 4px 6px -1px rgba(102, 126, 234, 0.1), 0 2px 4px -1px rgba(102, 126, 234, 0.06) !important;
+}
+
+/* Input Group Text */
+.input-group-text {
+    background-color: #f1f5f9 !important;
+    border-color: #e2e8f0 !important;
+    color: var(--secondary-color) !important;
+}
+
+/* Modal Header */
+.modal-header {
+    background-color: var(--primary-color) !important;
+    color: #ffffff !important;
+}
+
+/* Alert Colors - Matching Login Page Gradients */
+.alert-primary {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+    border-color: var(--primary-color) !important;
+    color: #ffffff !important;
+}
+
+.alert-success {
+    background: linear-gradient(135deg, #81FBB8 0%, #28C76F 100%) !important;
+    color: #ffffff !important;
+}
+
+.alert-danger {
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%) !important;
+    color: #ffffff !important;
+}
+
+/* Toggle Switch */
+.form-check-input:checked {
+    background-color: var(--primary-color) !important;
+    border-color: var(--primary-color) !important;
+}
+
+/* Range Slider */
+.form-range::-webkit-slider-thumb {
+    background: var(--primary-color) !important;
+}
+
+/* Select Options */
+.form-select:focus {
+    border-color: var(--primary-color) !important;
+    box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25) !important;
+}

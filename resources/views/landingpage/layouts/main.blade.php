@@ -7,7 +7,7 @@
     <meta name="keywords" content="Cake, unica, creative, html">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>Manvey Bakery</title>
+    <title>Tas</title>
 
     <!-- Google Font -->
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&display=swap"
@@ -15,7 +15,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap"
         rel="stylesheet">
 
-    <link rel="shortcut icon" href="{{ asset('assets/img/logobakery1.png') }}" type="image/x-icon">
+    <link rel="shortcut icon" href="{{ asset('assets/img/logoo.png') }}" type="image/x-icon">
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
@@ -26,11 +26,14 @@
     <link rel="stylesheet" href="{{ asset('assets/css/barfiller.css') }}" type="text/css">
     <link rel="stylesheet" href="{{ asset('assets/css/magnific-popup.css') }}" type="text/css">
     <link rel="stylesheet" href="{{ asset('assets/css/font-awesome.min.css') }}" type="text/css">
+    <!-- Font Awesome 6 for modern icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link rel="stylesheet" href="{{ asset('assets/css/elegant-icons.css') }}" type="text/css">
     <link rel="stylesheet" href="{{ asset('assets/css/nice-select.css') }}" type="text/css">
     <link rel="stylesheet" href="{{ asset('assets/css/owl.carousel.min.css') }}" type="text/css">
     <link rel="stylesheet" href="{{ asset('assets/css/slicknav.min.css') }}" type="text/css">
     <link rel="stylesheet" href="{{ asset('assets/css/style.css') }}" type="text/css">
+    <link rel="stylesheet" href="{{ asset('assets/css/modern-style.css') }}" type="text/css">
     <link href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css" rel="stylesheet">
     @yield('style')
 </head>
@@ -58,14 +61,14 @@
             </div>
         </div>
         <div class="offcanvas__logo">
-            <a href="/"><img src="{{ asset('assets/img/logobakery1.png') }}" width="120px" height="72px"
+            <a href="/"><img src="{{ asset('assets/img/logoo.png') }}" width="120px" height="72px"
                     alt=""></a>
         </div>
         <div id="mobile-menu-wrap"></div>
         <div class="offcanvas__option">
             <ul>
                 @guest
-                    <li><a href="/login" class="btn text-light fw-bold" style="background-color: #dda5a5;">Sign in</a></li>
+                    <li><a href="/login" class="btn text-light fw-bold" style="background-color: #000;">Sign in</a></li>
                 @endguest
                 @auth
                     <li>
@@ -121,6 +124,7 @@
     <script src="https://code.jquery.com/jquery-1.12.4.js" integrity="sha256-Qw82+bXyGq6MydymqBxNPYTaUXXq7c8v3CwiYwLLNXU="
         crossorigin="anonymous"></script>
     <script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js"></script>
+    <script src="{{ asset('assets/js/modern-animations.js') }}"></script>
 
     @yield('script')
 </body>

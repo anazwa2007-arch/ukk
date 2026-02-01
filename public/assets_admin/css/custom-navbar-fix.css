@@ -1,0 +1,32 @@
+/* Custom Admin Navbar Fixes */
+
+/* Fix logo and toggle button spacing */
+.header .d-flex.align-items-center {
+    max-width: fit-content !important;
+    gap: 5px !important;
+    margin-right: auto !important;
+}
+
+.header .logo {
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.header .logo img {
+    max-width: 80px !important;
+    max-height: 45px !important;
+    object-fit: contain !important;
+}
+
+.header .toggle-sidebar-btn {
+    margin: 0 !important;
+    padding: 0 10px !important;
+    font-size: 24px !important;
+}
+
+/* Fix profile image */
+.header-nav .nav-profile img {
+    width: 36px !important;
+    height: 36px !important;
+    object-fit: cover !important;
+}

@@ -22,7 +22,7 @@
                     <a class="nav-link" href="/data-kategori"><i class="bi bi-circle"></i><span>Data Kategori</span></a>
                 </li>
                 <li>
-                    <a class="nav-link" href="/data-kue"><i class="bi bi-circle"></i><span>Data Kue</span></a>
+                    <a class="nav-link" href="/data-tas"><i class="bi bi-circle"></i><span>Data Tas</span></a>
                 </li>
             </ul>
         </li><!-- End data Nav -->

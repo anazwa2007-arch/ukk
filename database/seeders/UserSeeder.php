@@ -17,7 +17,7 @@ class UserSeeder extends Seeder
         \App\Models\User::create([
             'name' => 'Administrator',
             'email' => 'admin@gmail.com',
-            'password' => bcrypt('1sampek8'),
+            'password' => bcrypt('123456768'),
             'level' => 'admin'
         ]);
     }

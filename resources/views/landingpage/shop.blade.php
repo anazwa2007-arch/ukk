@@ -32,7 +32,7 @@
                         <div class="dropdown">
                             <button class="btn btn-secondary dropdown-toggle" type="button" id="dropdownMenuButton1"
                                 data-bs-toggle="dropdown" aria-expanded="false">
-                                Kategori Kue
+                                Kategori Tas
                             </button>
                             <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
                                 <li><a class="dropdown-item" href="/shop">Semua</a></li>
@@ -42,8 +42,8 @@
                                 @endforeach
                             </ul>
                         </div>
-                        <input type="text" class="form-control ms-3" id="cari" placeholder="Cari Kue"
-                            aria-label="Cari Kue">
+                        <input type="text" class="form-control ms-3" id="cari" placeholder="Cari Tas"
+                            aria-label="Cari Tas">
                     </div>
 
                 </div>

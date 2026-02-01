@@ -90,12 +90,15 @@ class AdminDashboardController extends Controller
 
     public function settingProses(Request $request)
     {
-        $setting = Setting::where('id', 1)->first();
+        $setting = Setting::first();
 
         $data = $request->validate([
-            'gambar_1' => 'nullable|image|max:1028',
-            'gambar_2' => 'nullable|image|max:1028',
-            'gambar_3' => 'nullable|image|max:1028',
+            'gambar_1' => 'nullable|image|max:5120',
+            'gambar_2' => 'nullable|image|max:5120',
+            'gambar_3' => 'nullable|image|max:5120',
+            'map_latitude' => 'nullable|string',
+            'map_longitude' => 'nullable|string',
+            'map_address' => 'nullable|string',
         ]);
 
         if (!isset($setting)) {
@@ -108,13 +111,18 @@ class AdminDashboardController extends Controller
             if ($request->file('gambar_3')) {
                 $data['gambar_3'] = $request->file('gambar_3')->store('settingImg', 'public');
             }
+            
+            // Handle map fields
+            $data['map_latitude'] = $request->map_latitude;
+            $data['map_longitude'] = $request->map_longitude;
+            $data['map_address'] = $request->map_address;
 
             Setting::create($data);
 
             return back()->with('success', 'Carousel Berhasil Diubah!');
         } else {
             if ($request->file('gambar_1')) {
-                if (file_exists(storage_path('app/public/' . $setting->gambar_1) && isset($setting->gambar_1))) {
+                if (isset($setting->gambar_1) && file_exists(storage_path('app/public/' . $setting->gambar_1))) {
                     unlink(storage_path('app/public/' . $setting->gambar_1));
                 }
                 $data['gambar_1'] = $request->file('gambar_1')->store('settingImg', 'public');
@@ -123,7 +131,7 @@ class AdminDashboardController extends Controller
             }
 
             if ($request->file('gambar_2')) {
-                if (file_exists(storage_path('app/public/' . $setting->gambar_2) && isset($setting->gambar_2))) {
+                if (isset($setting->gambar_2) && file_exists(storage_path('app/public/' . $setting->gambar_2))) {
                     unlink(storage_path('app/public/' . $setting->gambar_2));
                 }
                 $data['gambar_2'] = $request->file('gambar_2')->store('settingImg', 'public');
@@ -132,7 +140,7 @@ class AdminDashboardController extends Controller
             }
 
             if ($request->file('gambar_3')) {
-                if (file_exists(storage_path('app/public/' . $setting->gambar_3) && isset($setting->gambar_3))) {
+                if (isset($setting->gambar_3) && file_exists(storage_path('app/public/' . $setting->gambar_3))) {
                     unlink(storage_path('app/public/' . $setting->gambar_3));
                 }
                 $data['gambar_3'] = $request->file('gambar_3')->store('settingImg', 'public');
@@ -140,7 +148,12 @@ class AdminDashboardController extends Controller
                 $data['gambar_3'] = $setting->gambar_3;
             }
 
-            Setting::where('id', 1)->update($data);
+            // Handle map fields
+            $data['map_latitude'] = $request->map_latitude;
+            $data['map_longitude'] = $request->map_longitude;
+            $data['map_address'] = $request->map_address;
+
+            $setting->update($data);
 
             return back()->with('success', 'Carousel Berhasil Diubah!');
         }

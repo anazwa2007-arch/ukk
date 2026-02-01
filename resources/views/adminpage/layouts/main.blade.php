@@ -5,12 +5,12 @@
     <meta charset="utf-8">
     <meta content="width=device-width, initial-scale=1.0" name="viewport">
 
-    <title>Manvey Bakery</title>
+    <title>Tas</title>
     <meta content="" name="description">
     <meta content="" name="keywords">
 
     <!-- Favicons -->
-    <link href="{{ asset('assets/img/logobakery1.png') }}" rel="icon">
+    <link href="{{ asset('assets/img/logoo.png') }}" rel="icon">
     <link href="{{ asset('assets_adminR/img/apple-touch-icon.png') }}" rel="apple-touch-icon">
 
     <!-- Google Fonts -->
@@ -30,6 +30,13 @@
 
     <!-- Template Main CSS File -->
     <link href="{{ asset('assets_adminR/css/style.css') }}" rel="stylesheet">
+    
+    <!-- Custom Navbar Fix -->
+    <link href="{{ asset('assets_admin/css/custom-navbar-fix.css') }}" rel="stylesheet">
+    
+    <!-- Custom Admin Colors - Indigo/Slate Theme -->
+    <link href="{{ asset('assets_admin/css/admin-custom-colors.css') }}" rel="stylesheet">
+    
     <link rel="stylesheet" type="text/css" href="https://cdn.datatables.net/1.13.1/css/jquery.dataTables.css">
     <link rel="stylesheet" href="https://cdn.datatables.net/1.13.1/css/dataTables.bootstrap5.min.css">
     <link rel="stylesheet" href="https://cdn.datatables.net/responsive/2.4.0/css/responsive.bootstrap5.min.css">
